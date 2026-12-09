@@ -1,0 +1,14 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "vpsprovider",
+  "description": "Dedicated servers from your agent: prices, sizing, order links and server management in Code Mode.",
+  "version": "0.3.0",
+  "author": {
+    "name": "VPS Provider",
+    "url": "https://vpsprovider.io"
+  },
+  "homepage": "https://vpsprovider.io/render",
+  "repository": "https://github.com/manuelsegnana-00/vpsprovider-mcp",
+  "license": "MIT",
+  "logo": "https://vpsprovider.io/logo-512.png"
+}
