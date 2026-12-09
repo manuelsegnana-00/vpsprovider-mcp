@@ -76,3 +76,9 @@ async () => {
 ## License
 
 The files in this repository are released under the MIT License. The VPS Provider service is subject to its [terms of service](https://vpsprovider.io/terms).
+
+## Try it on Glama
+
+[![VPS Provider MCP connector](https://glama.ai/mcp/connectors/io.vpsprovider/vpsprovider/badges/score.svg)](https://glama.ai/mcp/connectors/io.vpsprovider/vpsprovider)
+
+The [Glama listing](https://glama.ai/mcp/connectors/io.vpsprovider/vpsprovider) shows the server's tools with their quality score and lets you test the endpoint online with the MCP Inspector before adding it to your client.
