@@ -1,0 +1,10 @@
+{
+  "name": "vpsprovider",
+  "version": "0.3.0",
+  "description": "Dedicated servers from your agent: prices, sizing, order links and server management in Code Mode.",
+  "mcpServers": {
+    "vpsprovider": {
+      "httpUrl": "https://vpsprovider.io/mcp"
+    }
+  }
+}
