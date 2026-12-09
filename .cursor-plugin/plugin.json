@@ -1,0 +1,14 @@
+{
+  "name": "vpsprovider",
+  "displayName": "VPS Provider",
+  "description": "Dedicated servers from your agent: prices, sizing, order links and server management in Code Mode.",
+  "version": "0.3.0",
+  "author": {
+    "name": "VPS Provider",
+    "url": "https://vpsprovider.io"
+  },
+  "homepage": "https://vpsprovider.io/render",
+  "license": "MIT",
+  "logo": "https://vpsprovider.io/logo-512.png",
+  "mcpServers": "./mcp.json"
+}
