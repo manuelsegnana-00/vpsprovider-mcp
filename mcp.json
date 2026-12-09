@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "vpsprovider": {
+      "type": "http",
+      "url": "https://vpsprovider.io/mcp"
+    }
+  }
+}
