@@ -1,10 +1,1 @@
-{
-  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
-  "name": "io.vpsprovider/vpsprovider",
-  "title": "VPS Provider",
-  "description": "Dedicated servers: prices, sizing, order links and server management in Code Mode.",
-  "version": "0.3.0",
-  "websiteUrl": "https://vpsprovider.io/render",
-  "icons": [{ "src": "https://vpsprovider.io/logo-512.png", "mimeType": "image/png", "sizes": ["512x512"] }],
-  "remotes": [{ "type": "streamable-http", "url": "https://vpsprovider.io/mcp" }]
-}
+{"$schema":"https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json","name":"io.vpsprovider/vpsprovider","title":"VPS Provider","description":"Rent dedicated AMD and Intel servers and custom VPS: price list, sizing, orders, server management.","version":"0.3.1","websiteUrl":"https://vpsprovider.io","icons":[{"src":"https://vpsprovider.io/logo-512.png","mimeType":"image/png","sizes":["512x512"]}],"remotes":[{"type":"streamable-http","url":"https://vpsprovider.io/mcp"}]}
