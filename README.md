@@ -1,6 +1,6 @@
 # VPS Provider MCP server
 
-Remote MCP server for [VPS Provider](https://vpsprovider.io): bare metal dedicated servers rented by the month, in 14 locations.
+Remote MCP server for [VPS Provider](https://vpsprovider.io): rent dedicated AMD and Intel servers and custom-sized VPS from your AI agent. Read the price list, size a server, create an order link and manage your servers. Billed by the month, 3 or 6 months, no setup fee, 14 datacenters worldwide.
 
 - **Endpoint:** `https://vpsprovider.io/mcp` (Streamable HTTP)
 - **Sign-in:** OAuth 2.1 with PKCE and dynamic client registration. Your client opens the VPS Provider login the first time; API tokens from the Console also work as `Authorization: Bearer vpsp_…`.
